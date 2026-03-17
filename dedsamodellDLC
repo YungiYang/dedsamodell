@@ -1,0 +1,24 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "Key System",
+   KeySystem = true,
+   KeySettings = {
+      Title = "Access Control",
+      FileName = "VerifiedKey",
+      SaveKey = true,
+      Key = {"dedmaksim"} -- [cite: 5]
+   }
+})
+
+task.spawn(function()
+    local scripts = {
+       "https://raw.githubusercontent.com/dedsamdedf2wf23t/dedsamodell/refs/heads/main/dedallscript%20dedsamodellpaid.lua"
+    }
+    
+    for _, url in pairs(scripts) do
+        task.spawn(function() 
+            pcall(function() loadstring(game:HttpGet(url))() end) 
+        end)
+    end
+end)
